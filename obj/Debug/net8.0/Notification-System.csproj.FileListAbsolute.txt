@@ -1,0 +1,14 @@
+C:\Users\renua\OneDrive\Desktop\UnderstandingOOPSApp\Notification_System\obj\Debug\net8.0\Notification-System.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\renua\OneDrive\Desktop\UnderstandingOOPSApp\Notification_System\obj\Debug\net8.0\Notification-System.AssemblyInfoInputs.cache
+C:\Users\renua\OneDrive\Desktop\UnderstandingOOPSApp\Notification_System\obj\Debug\net8.0\Notification-System.AssemblyInfo.cs
+C:\Users\renua\OneDrive\Desktop\UnderstandingOOPSApp\Notification_System\obj\Debug\net8.0\Notification-System.csproj.CoreCompileInputs.cache
+C:\Users\renua\OneDrive\Desktop\UnderstandingOOPSApp\Notification_System\bin\Debug\net8.0\Notification-System.exe
+C:\Users\renua\OneDrive\Desktop\UnderstandingOOPSApp\Notification_System\bin\Debug\net8.0\Notification-System.deps.json
+C:\Users\renua\OneDrive\Desktop\UnderstandingOOPSApp\Notification_System\bin\Debug\net8.0\Notification-System.runtimeconfig.json
+C:\Users\renua\OneDrive\Desktop\UnderstandingOOPSApp\Notification_System\bin\Debug\net8.0\Notification-System.dll
+C:\Users\renua\OneDrive\Desktop\UnderstandingOOPSApp\Notification_System\bin\Debug\net8.0\Notification-System.pdb
+C:\Users\renua\OneDrive\Desktop\UnderstandingOOPSApp\Notification_System\obj\Debug\net8.0\Notification-System.dll
+C:\Users\renua\OneDrive\Desktop\UnderstandingOOPSApp\Notification_System\obj\Debug\net8.0\refint\Notification-System.dll
+C:\Users\renua\OneDrive\Desktop\UnderstandingOOPSApp\Notification_System\obj\Debug\net8.0\Notification-System.pdb
+C:\Users\renua\OneDrive\Desktop\UnderstandingOOPSApp\Notification_System\obj\Debug\net8.0\Notification-System.genruntimeconfig.cache
+C:\Users\renua\OneDrive\Desktop\UnderstandingOOPSApp\Notification_System\obj\Debug\net8.0\ref\Notification-System.dll
